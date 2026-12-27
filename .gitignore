@@ -1,0 +1,9 @@
+# The public tree is an explicit allowlist.
+*
+!.gitignore
+!README.md
+!requirements.txt
+!graph.py
+!recommend.py
+!test_recommend.py
+!statistics_report.py
